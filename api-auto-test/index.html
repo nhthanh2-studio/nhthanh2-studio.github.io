@@ -26,8 +26,6 @@ a{color:#0369a1}@media(prefers-color-scheme:dark){body{background:#0f172a;color:
 <p>You can delete everything by removing the extension or clearing its site data.</p>
 <h2>Network requests</h2>
 <p>The extension sends HTTP requests <strong>only</strong> to the servers you configure as test targets, and only when you run a test. Cookies are not sent unless you enable &quot;include credentials&quot;. No request is made to the developer or to any third party, with one optional exception: the start screen has a &quot;Try with a live server (demo)&quot; button. Only if you click it and confirm the dialog, it fills in the Base URL of a public sample folder of static files operated by the developer (<code>https://onlinelearning.com.vn/smoke_api_auto_test</code>). Requests to it happen only when you then press Run and grant Chrome's host permission for that origin; they are plain <code>GET</code> requests for sample JSON/text files and carry none of your data (the access log of that web server sees the usual connection details, such as IP address and user agent). Do not click the button if you do not want this. All code is bundled; no remote code is loaded.</p>
-<h2>Optional support link</h2>
-<p>A small, optional link at the bottom of the extension opens, in a new tab and only when you click it, a page on the developer's own website (<a href="support/">nhthanh2-studio.github.io/api-auto-test/support/</a>) that shows bank-transfer details for voluntary donations. The extension sends no data to that page and does not track clicks. Donating is entirely optional and no feature depends on it.</p>
 <h2>Permissions</h2>
 <ul>
 <li><code>storage</code> — save your settings and test suites locally.</li>
