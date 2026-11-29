@@ -12,7 +12,7 @@ a{color:#0369a1}@media(prefers-color-scheme:dark){body{background:#0f172a;color:
 </head>
 <body>
 <h1>Privacy Policy — API Auto Test Studio</h1>
-<p><em>Last updated: 2026-11-23</em></p>
+<p><em>Last updated: 2026-11-29</em></p>
 <p>API Auto Test Studio is a browser extension that runs RESTful API and JSON-RPC 2.0 test cases that you import from Excel files.</p>
 <h2>Data we collect</h2>
 <p><strong>None.</strong> The extension has no server, no analytics, no telemetry, no advertising and no account system. The developer does not receive any of your data.</p>
@@ -25,7 +25,7 @@ a{color:#0369a1}@media(prefers-color-scheme:dark){body{background:#0f172a;color:
 </ul>
 <p>You can delete everything by removing the extension or clearing its site data.</p>
 <h2>Network requests</h2>
-<p>The extension sends HTTP requests <strong>only</strong> to the servers you configure as test targets, and only when you run a test. Cookies are not sent unless you enable &quot;include credentials&quot;. No request is made to the developer or to any third party. All code is bundled; no remote code is loaded.</p>
+<p>The extension sends HTTP requests <strong>only</strong> to the servers you configure as test targets, and only when you run a test. Cookies are not sent unless you enable &quot;include credentials&quot;. No request is made to the developer or to any third party, with one optional exception: the start screen has a &quot;Try with a live server (demo)&quot; button. Only if you click it and confirm the dialog, it fills in the Base URL of a public sample folder of static files operated by the developer (<code>https://onlinelearning.com.vn/smoke_api_auto_test</code>). Requests to it happen only when you then press Run and grant Chrome's host permission for that origin; they are plain <code>GET</code> requests for sample JSON/text files and carry none of your data (the access log of that web server sees the usual connection details, such as IP address and user agent). Do not click the button if you do not want this. All code is bundled; no remote code is loaded.</p>
 <h2>Permissions</h2>
 <ul>
 <li><code>storage</code> — save your settings and test suites locally.</li>
